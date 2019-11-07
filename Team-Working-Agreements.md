@@ -5,7 +5,8 @@ Logistics
 - Development environment: Android Studio
 - Software Development Kit: Flutter
 - Virtual machines: 
-- Coding style/standards: 
+- Coding style/standards: *Your Coding Standard/Style Guide should specify a Unit Test naming
+convention*
 
 Work (Process) Patterns
 - Definition(s) of Done
@@ -20,3 +21,4 @@ Product Design Patterns
 - Product architecture
 - Common approach to common problems
 - Error handling
+
